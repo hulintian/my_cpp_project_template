@@ -2,7 +2,7 @@
 
 使用cmake构建项目，Makefile封装命令
 
-![](/home/hlt/things_i_explore/cpp_project_temp/imgs/proj_struct.png)
+![](imgs/proj_struct.png)
 
 ## make的功能
 
